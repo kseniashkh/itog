@@ -1,4 +1,3 @@
-/* СБРОС И ШРИФТЫ */
 * {
     margin: 0;
     padding: 0;
@@ -68,7 +67,7 @@ body {
     overflow-x: hidden;
 }
 
-/* ШАПКА */
+
 .component {
     width: 100%;
     padding: 0 clamp(20px, 5vw, 100px);
@@ -182,7 +181,7 @@ body {
     text-decoration: underline;
 }
 
-/* ХЛЕБНЫЕ КРОШКИ */
+
 .view {
     display: flex;
     gap: 10px;
@@ -196,7 +195,7 @@ body {
     color: var(--text-color);
 }
 
-/* КОНТЕНТ */
+
 .frame-2 {
     width: 100%;
     padding: clamp(30px, 5vw, 80px) clamp(20px, 5vw, 100px);
@@ -309,7 +308,7 @@ body {
     font-size: 18px;
 }
 
-/* ПОДВАЛ */
+
 .footer {
     width: 100%;
     padding: clamp(30px, 5vw, 80px) clamp(20px, 5vw, 100px);
@@ -402,7 +401,7 @@ body {
     color: var(--gray);
 }
 
-/* АДАПТИВ */
+
 @media (min-width: 769px) {
     .menu-button-container {
         display: none;
@@ -473,11 +472,9 @@ body {
         gap: 20px;
     }
 }
-/* =========================================
-   СТИЛИ ДЛЯ ПОПАПА (МОДАЛЬНОГО ОКНА)
-   ========================================= */
+
 .modal-toggle {
-    display: none; /* Скрываем чекбокс */
+    display: none;
 }
 
 .modal {
@@ -492,7 +489,7 @@ body {
     transition: opacity 0.3s ease, visibility 0.3s ease;
 }
 
-/* Затемненный фон */
+
 .modal-overlay {
     position: absolute;
     inset: 0;
@@ -500,7 +497,7 @@ body {
     cursor: pointer;
 }
 
-/* Само окно */
+
 .modal-content {
     position: relative;
     background-color: #23262f;
@@ -513,7 +510,7 @@ body {
     transition: transform 0.3s ease;
 }
 
-/* Анимация открытия */
+
 .modal-toggle:checked ~ .modal {
     opacity: 1;
     visibility: visible;
@@ -523,7 +520,7 @@ body {
     transform: translateY(0);
 }
 
-/* Кнопка закрытия */
+
 .modal-close {
     position: absolute;
     top: 15px;
@@ -538,7 +535,7 @@ body {
     color: #b0b0b0;
 }
 
-/* Стили формы внутри */
+
 .modal-title {
     font-family: var(--font-heading, "Oswald", sans-serif);
     font-size: 28px;
@@ -602,19 +599,17 @@ body {
     background-color: #e0e0e0;
 }
 
-/* Мобильная адаптация попапа */
+
 @media (max-width: 768px) {
     .modal-content {
         padding: 30px 20px;
         max-width: 90%;
     }
 }
-/* =========================================
-   СОЦИАЛЬНЫЕ ИКОНКИ (FONT AWESOME)
-   ========================================= */
+
 .social-row {
     display: flex;
-    gap: 12px; /* Расстояние между иконками */
+    gap: 12px; 
     flex-wrap: wrap;
     margin-bottom: 15px;
 }
@@ -625,18 +620,18 @@ body {
     justify-content: center;
     width: 40px;
     height: 40px;
-    border-radius: 50%; /* Делаем круглыми */
-    border: 1px solid rgba(255, 255, 255, 0.3); /* Полупрозрачная рамка */
+    border-radius: 50%;
+    border: 1px solid rgba(255, 255, 255, 0.3);
     color: #ffffff;
     font-size: 18px;
     transition: all 0.3s ease;
     text-decoration: none;
 }
 
-/* Эффект при наведении */
+
 .social-icon:hover {
     background-color: #ffffff;
-    color: #23262f; /* Темный цвет при наведении */
+    color: #23262f;
     border-color: #ffffff;
-    transform: translateY(-3px); /* Легкое поднятие вверх */
+    transform: translateY(-3px);
 }
