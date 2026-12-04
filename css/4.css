@@ -1,4 +1,3 @@
-/* СБРОС И ШРИФТЫ */
 * {
     margin: 0;
     padding: 0;
@@ -67,7 +66,7 @@ body {
     padding-bottom: 60px;
 }
 
-/* ШАПКА */
+
 .header {
     width: 100%;
     padding: 0 clamp(20px, 5vw, 100px);
@@ -181,7 +180,7 @@ body {
     text-decoration: underline;
 }
 
-/* КОНТЕНТ */
+
 .breadcrumbs {
     display: flex;
     gap: 10px;
@@ -341,7 +340,7 @@ body {
     max-height: none !important;
 }
 
-/* ПОДВАЛ */
+
 .footer {
     width: 100%;
     padding: clamp(30px, 5vw, 80px) clamp(20px, 5vw, 100px);
@@ -436,9 +435,8 @@ body {
     color: var(--gray);
 }
 
-/* АДАПТИВ */
+
 @media (min-width: 769px) {
-    /* Десктоп: прячем бургер, меню в строку */
     .menu-button-container { display: none; }
     .menu {
         position: static; flex-direction: row; width: auto;
@@ -448,28 +446,26 @@ body {
     .menu li { padding: 0; border-bottom: none; }
     .menu li a { font-size: 18px; }
     
-    /* Подчеркивание активного пункта */
+  
     .menu li a.active { text-decoration: none; position: relative; }
     .menu li a.active::after {
         content: ''; position: absolute; bottom: -5px; left: 0; width: 100%; height: 2px; background: #fff;
     }
 
-    /* --- ИСПРАВЛЕНИЕ СЕТКИ (ВМЕСТО FLEX) --- */
     
-    /* Используем Grid для двух колонок */
     .about-content, .philosophy-content, .contacts-content {
         display: grid;
-        grid-template-columns: 1fr 1fr; /* Две равные колонки */
-        gap: 60px; /* Отступ между текстом и картинкой */
-        align-items: center; /* Центрируем по вертикали (можно поменять на start) */
+        grid-template-columns: 1fr 1fr;
+        gap: 60px; 
+        align-items: center; 
     }
 
-    /* Сбрасываем старые флексовые отступы */
+   
     .about-text, .philosophy-text, .contacts-text { 
         padding: 0 !important; 
     }
 
-    /* Картинки подстраиваются под колонку */
+  
     .about-img { 
         width: 100%; 
         height: 100%; 
@@ -477,21 +473,21 @@ body {
         object-fit: cover; 
     }
 
-    /* Для блока "Философия" меняем местами картинку и текст (картинка слева) */
+    
     .philosophy-content {
         grid-template-columns: 1fr 1fr;
     }
     .philosophy-content .about-img {
-        order: -1; /* Ставим картинку первой (слева) */
+        order: -1;
     }
     
-    /* Карта в контактах должна быть растянута */
+   
     .contacts-content .about-img {
         max-height: none;
         height: 100%;
     }
     
-    /* Картинка "Чертеж" на всю ширину (оставляем как было) */
+    
     .full-width-img {
         max-width: 100% !important; 
         width: 100%; 
@@ -511,11 +507,9 @@ body {
         text-align: center;
     }
 }
-/* =========================================
-   СТИЛИ ДЛЯ ПОПАПА (МОДАЛЬНОГО ОКНА)
-   ========================================= */
+
 .modal-toggle {
-    display: none; /* Скрываем чекбокс */
+    display: none; 
 }
 
 .modal {
@@ -530,7 +524,7 @@ body {
     transition: opacity 0.3s ease, visibility 0.3s ease;
 }
 
-/* Затемненный фон */
+
 .modal-overlay {
     position: absolute;
     inset: 0;
@@ -538,7 +532,7 @@ body {
     cursor: pointer;
 }
 
-/* Само окно */
+
 .modal-content {
     position: relative;
     background-color: #23262f;
@@ -551,7 +545,7 @@ body {
     transition: transform 0.3s ease;
 }
 
-/* Анимация открытия */
+
 .modal-toggle:checked ~ .modal {
     opacity: 1;
     visibility: visible;
@@ -561,7 +555,7 @@ body {
     transform: translateY(0);
 }
 
-/* Кнопка закрытия */
+
 .modal-close {
     position: absolute;
     top: 15px;
@@ -576,7 +570,7 @@ body {
     color: #b0b0b0;
 }
 
-/* Стили формы внутри */
+
 .modal-title {
     font-family: var(--font-heading, "Oswald", sans-serif);
     font-size: 28px;
@@ -640,19 +634,17 @@ body {
     background-color: #e0e0e0;
 }
 
-/* Мобильная адаптация попапа */
+
 @media (max-width: 768px) {
     .modal-content {
         padding: 30px 20px;
         max-width: 90%;
     }
 }
-/* =========================================
-   СОЦИАЛЬНЫЕ ИКОНКИ (FONT AWESOME)
-   ========================================= */
+
 .social-row {
     display: flex;
-    gap: 12px; /* Расстояние между иконками */
+    gap: 12px; 
     flex-wrap: wrap;
     margin-bottom: 15px;
 }
@@ -663,18 +655,16 @@ body {
     justify-content: center;
     width: 40px;
     height: 40px;
-    border-radius: 50%; /* Делаем круглыми */
-    border: 1px solid rgba(255, 255, 255, 0.3); /* Полупрозрачная рамка */
+    border-radius: 50%;
+    border: 1px solid rgba(255, 255, 255, 0.3);
     color: #ffffff;
     font-size: 18px;
     transition: all 0.3s ease;
     text-decoration: none;
 }
-
-/* Эффект при наведении */
 .social-icon:hover {
     background-color: #ffffff;
-    color: #23262f; /* Темный цвет при наведении */
+    color: #23262f;
     border-color: #ffffff;
-    transform: translateY(-3px); /* Легкое поднятие вверх */
+    transform: translateY(-3px); 
 }
